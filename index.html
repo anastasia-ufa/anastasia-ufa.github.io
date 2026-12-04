@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ателье «Анастасия» — ремонт и пошив одежды, Уфа, Маршала Жукова, 5/2 (демо)</title>
+<meta name="description" content="Демо-концепт сайта ателье «Анастасия» в Уфе: укорачивание, ушивание, ремонт и пошив одежды. ТСК «Весна», ул. Маршала Жукова, 5/2, 3 этаж.">
+<meta name="theme-color" content="#141110">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/manrope-800.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+<!-- Спрайт: иконки в стиле Lucide и предметы ателье (нарисованы вручную) -->
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- общие градиенты -->
+    <linearGradient id="g-steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f7f5"/><stop offset=".42" stop-color="#c3c6ca"/><stop offset=".55" stop-color="#7b8086"/><stop offset="1" stop-color="#dfe1e3"/></linearGradient>
+    <linearGradient id="g-steel-h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8c9096"/><stop offset=".5" stop-color="#f4f4f2"/><stop offset="1" stop-color="#9a9ea3"/></linearGradient>
+    <linearGradient id="g-handle" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b65a"/><stop offset=".55" stop-color="#c97d1e"/><stop offset="1" stop-color="#8a500e"/></linearGradient>
+    <radialGradient id="g-pivot" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#7c8187"/></radialGradient>
+    <linearGradient id="g-tape" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8dc7c"/><stop offset=".5" stop-color="#ecbd3c"/><stop offset="1" stop-color="#d9a21f"/></linearGradient>
+    <linearGradient id="g-brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a20"/><stop offset=".3" stop-color="#e3c46e"/><stop offset=".42" stop-color="#fff2c2"/><stop offset=".62" stop-color="#c9a24a"/><stop offset="1" stop-color="#6c4e18"/></linearGradient>
+    <linearGradient id="g-shade-h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset=".4" stop-color="#000" stop-opacity="0"/><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></linearGradient>
+    <pattern id="p-dimple" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.3" fill="#3c2a0a" fill-opacity=".38"/><circle cx="3.8" cy="3.8" r=".9" fill="#fff" fill-opacity=".55"/></pattern>
+    <clipPath id="cp-thimble"><path d="M28 160 L40 52 C44 16 116 16 120 52 L132 160 Z"/></clipPath>
+    <linearGradient id="g-wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a06a32"/><stop offset=".4" stop-color="#f1d3a0"/><stop offset=".6" stop-color="#d7a967"/><stop offset="1" stop-color="#8e5c28"/></linearGradient>
+    <linearGradient id="g-wood-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dcae"/><stop offset="1" stop-color="#d4a462"/></linearGradient>
+    <linearGradient id="g-thread" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#151b2c"/><stop offset=".3" stop-color="#34446c"/><stop offset=".45" stop-color="#7486b4"/><stop offset=".62" stop-color="#34436a"/><stop offset="1" stop-color="#11162a"/></linearGradient>
+    <pattern id="p-thread" width="6" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-4)"><path d="M0 1.5h6" stroke="#fff" stroke-opacity=".16" stroke-width=".8"/></pattern>
+    <radialGradient id="g-cushion" cx=".42" cy=".32" r=".75"><stop offset="0" stop-color="#fbf3e6"/><stop offset=".55" stop-color="#e6d2b4"/><stop offset="1" stop-color="#a98a62"/></radialGradient>
+    <linearGradient id="g-base" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b3518"/><stop offset=".45" stop-color="#b47a40"/><stop offset="1" stop-color="#4e2c12"/></linearGradient>
+    <path id="tape-path" d="M24 62 C110 12 205 50 172 132 S112 252 282 262"/>
+  </defs>
+
+  <!-- Иконки (Lucide-стиль, stroke 1.5) -->
+  <symbol id="i-aur" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-adr" viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></symbol>
+  <symbol id="i-ad" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-au" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+  <symbol id="i-cu" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+  <symbol id="i-cd" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path class="v" d="M12 5v14"/></symbol>
+
+  <!-- Предметы ателье -->
+  <symbol id="s-scissors" viewBox="0 0 400 170">
+    <ellipse cx="92" cy="128" rx="54" ry="31" fill="none" stroke="url(#g-handle)" stroke-width="15"/>
+    <ellipse cx="92" cy="122" rx="50" ry="25" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2.5"/>
+    <path d="M196 90 C176 104 160 114 142 122" fill="none" stroke="url(#g-steel)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M186 93 C250 105 330 109 396 99 C392 95 330 90 252 84 L196 78 Z" fill="url(#g-steel)" stroke="#6c7177" stroke-width=".8"/>
+    <path d="M196 76 C178 66 160 56 140 50" fill="none" stroke="url(#g-steel)" stroke-width="11" stroke-linecap="round"/>
+    <ellipse cx="98" cy="44" rx="46" ry="30" fill="none" stroke="url(#g-handle)" stroke-width="15"/>
+    <ellipse cx="98" cy="38" rx="42" ry="24" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2.5"/>
+    <path d="M186 73 C250 61 330 55 396 64 C392 70 330 76 252 84 L196 90 Z" fill="url(#g-steel)" stroke="#6c7177" stroke-width=".8"/>
+    <path d="M214 74 C270 64 330 60 388 65" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.6"/>
+    <circle cx="192" cy="83" r="9" fill="url(#g-pivot)" stroke="#5f646a" stroke-width="1"/>
+    <path d="M187 83h10" stroke="#4b5056" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="s-tape" viewBox="0 0 300 300">
+    <use href="#tape-path" fill="none" stroke="#a57a16" stroke-width="35" transform="translate(3 4)" stroke-linecap="butt"/>
+    <use href="#tape-path" fill="none" stroke="url(#g-tape)" stroke-width="33"/>
+    <use href="#tape-path" fill="none" stroke="#3a2a12" stroke-opacity=".7" stroke-width="33" stroke-dasharray="1 5.4"/>
+    <use href="#tape-path" fill="none" stroke="#efc34a" stroke-width="17"/>
+    <use href="#tape-path" fill="none" stroke="#3a2a12" stroke-opacity=".85" stroke-width="33" stroke-dasharray="1.6 30.4"/>
+    <text font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="500" fill="#3a2a12" dy="3"><textPath href="#tape-path" startOffset="36">40</textPath></text>
+    <text font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="500" fill="#3a2a12" dy="3"><textPath href="#tape-path" startOffset="100">41</textPath></text>
+    <text font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="500" fill="#3a2a12" dy="3"><textPath href="#tape-path" startOffset="164">42</textPath></text>
+    <text font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="500" fill="#3a2a12" dy="3"><textPath href="#tape-path" startOffset="228">43</textPath></text>
+    <text font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="500" fill="#3a2a12" dy="3"><textPath href="#tape-path" startOffset="292">44</textPath></text>
+    <text font-family="Manrope, Arial, sans-serif" font-size="9" font-weight="500" fill="#3a2a12" dy="3"><textPath href="#tape-path" startOffset="356">45</textPath></text>
+    <use href="#tape-path" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="5" transform="translate(-2 -9)"/>
+    <g transform="translate(24 62) rotate(-30)"><rect x="-9" y="-18" width="14" height="36" rx="2" fill="url(#g-steel-h)" stroke="#6c7177" stroke-width=".8"/></g>
+    <g transform="translate(282 262) rotate(4)"><rect x="-4" y="-18" width="12" height="36" rx="2" fill="url(#g-steel-h)" stroke="#6c7177" stroke-width=".8"/></g>
+  </symbol>
+
+  <symbol id="s-thimble" viewBox="0 0 160 190">
+    <path d="M28 160 L40 52 C44 16 116 16 120 52 L132 160 Z" fill="url(#g-brass)"/>
+    <rect x="20" y="16" width="120" height="146" fill="url(#p-dimple)" clip-path="url(#cp-thimble)"/>
+    <path d="M28 160 L40 52 C44 16 116 16 120 52 L132 160 Z" fill="url(#g-shade-h)"/>
+    <ellipse cx="68" cy="34" rx="16" ry="6" fill="#fff" fill-opacity=".45" transform="rotate(-14 68 34)"/>
+    <path d="M22 152 H138 L141 172 C112 184 48 184 19 172 Z" fill="url(#g-brass)"/>
+    <path d="M22 152 H138 L141 172 C112 184 48 184 19 172 Z" fill="url(#g-shade-h)"/>
+    <path d="M21 162 C50 170 110 170 139 162" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5"/>
+  </symbol>
+
+  <symbol id="s-spool" viewBox="0 0 220 270">
+    <path d="M14 222 V236 A96 26 0 0 0 206 236 V222 Z" fill="url(#g-wood)"/>
+    <ellipse cx="110" cy="222" rx="96" ry="26" fill="url(#g-wood-top)"/>
+    <rect x="34" y="52" width="152" height="172" fill="url(#g-thread)"/>
+    <rect x="34" y="52" width="152" height="172" fill="url(#p-thread)"/>
+    <ellipse cx="110" cy="224" rx="76" ry="14" fill="#0e1322" fill-opacity=".35"/>
+    <path d="M14 40 V54 A96 26 0 0 0 206 54 V40 Z" fill="url(#g-wood)"/>
+    <ellipse cx="110" cy="40" rx="96" ry="26" fill="url(#g-wood-top)"/>
+    <ellipse cx="110" cy="40" rx="78" ry="19" fill="none" stroke="#b9864a" stroke-opacity=".5" stroke-width="1.2"/>
+    <ellipse cx="110" cy="40" rx="17" ry="5.5" fill="#3a2414"/>
+    <path d="M186 140 C214 150 218 192 198 210 S168 246 204 266" fill="none" stroke="#3e4f7c" stroke-width="2.6" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="s-pins" viewBox="0 0 300 230">
+    <path d="M32 186 V198 A118 24 0 0 0 268 198 V186 Z" fill="url(#g-base)"/>
+    <ellipse cx="150" cy="186" rx="118" ry="24" fill="#9a6532"/>
+    <path d="M40 176 C20 110 80 58 150 58 C220 58 280 110 260 176 C220 198 80 198 40 176 Z" fill="url(#g-cushion)"/>
+    <g fill="none" stroke="#7a5a32" stroke-opacity=".32" stroke-width="1.5">
+      <path d="M150 62 C120 100 104 150 100 190"/><path d="M150 62 C150 110 150 150 150 194"/><path d="M150 62 C180 100 196 150 200 190"/>
+      <path d="M150 62 C96 92 62 132 56 180"/><path d="M150 62 C204 92 238 132 244 180"/>
+    </g>
+    <g stroke="#cfd2d6" stroke-width="2.2" stroke-linecap="round">
+      <line x1="112" y1="96" x2="86" y2="26"/><line x1="138" y1="84" x2="128" y2="12"/><line x1="160" y1="84" x2="172" y2="16"/>
+      <line x1="182" y1="94" x2="208" y2="28"/><line x1="206" y1="110" x2="246" y2="54"/><line x1="96" y1="112" x2="60" y2="52"/>
+    </g>
+    <circle cx="86" cy="26" r="8" fill="#c23a2e"/><circle cx="128" cy="12" r="8" fill="#e0a73a"/><circle cx="172" cy="16" r="8" fill="#1d1a18"/>
+    <circle cx="208" cy="28" r="8" fill="#f5f1ea"/><circle cx="246" cy="54" r="8" fill="#c23a2e"/><circle cx="60" cy="52" r="8" fill="#2b3a63"/>
+    <g fill="#fff" fill-opacity=".6"><circle cx="83.5" cy="23.5" r="2.4"/><circle cx="125.5" cy="9.5" r="2.4"/><circle cx="169.5" cy="13.5" r="2.4"/><circle cx="205.5" cy="25.5" r="2.4"/><circle cx="243.5" cy="51.5" r="2.4"/><circle cx="57.5" cy="49.5" r="2.4"/></g>
+    <line x1="232" y1="146" x2="292" y2="84" stroke="url(#g-steel-h)" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="288" cy="88" rx="1.4" ry="3.2" fill="#555" transform="rotate(45 288 88)"/>
+    <path d="M288 88 C276 70 300 56 290 40" fill="none" stroke="#c23a2e" stroke-width="1.8" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#services">Перейти к услугам</a>
+
+<div class="demo" role="note"><b>Демо-концепт, не официальный сайт, удалим по первой просьбе</b></div>
+
+<header class="header">
+  <a class="logo" href="#top" aria-label="Ателье «Анастасия» — на главную">анастасия<sup>+</sup></a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="#services">Услуги</a>
+    <a href="#about">О нас</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#location">Контакты</a>
+  </nav>
+  <a class="cta-link" href="#appointment">Записаться <svg class="ic"><use href="#i-aur"/></svg></a>
+</header>
+
+<main>
+  <!-- 01 HERO -->
+  <section class="hero" id="top" aria-label="Ателье «Анастасия»">
+    <div class="scene">
+      <svg class="backdrop" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="bd-a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <linearGradient id="bd-b" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffd9cc" stop-opacity="0"/><stop offset=".55" stop-color="#ffd9cc" stop-opacity=".14"/><stop offset="1" stop-color="#ffd9cc" stop-opacity="0"/></linearGradient>
+          <linearGradient id="bd-m" x1="0" y1="0" x2="0" y2="1"><stop offset=".05" stop-color="#fff" stop-opacity="0"/><stop offset=".24" stop-color="#fff"/><stop offset=".78" stop-color="#fff"/><stop offset=".98" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <mask id="bd-mask"><rect width="1440" height="900" fill="url(#bd-m)"/></mask>
+        </defs>
+        <g mask="url(#bd-mask)">
+          <path d="M-80 330 C280 90 720 80 1040 300 C1260 450 1420 380 1540 260 L1540 310 C1420 440 1260 510 1030 360 C720 150 300 160 -80 390 Z" fill="url(#bd-a)"/>
+          <path d="M-80 650 C260 470 640 430 980 560 C1220 650 1380 560 1540 420 L1540 460 C1380 610 1220 700 970 610 C640 490 260 530 -80 690 Z" fill="url(#bd-b)"/>
+          <path d="M-40 570 C400 360 900 260 1500 110" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="1.2" stroke-dasharray="10 7"/>
+          <path d="M-40 290 C500 380 1000 690 1500 820" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1.2"/>
+          <path d="M220 -20 C430 300 760 520 1500 600" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="1"/>
+        </g>
+      </svg>
+
+      <div class="obj o-scissors" aria-hidden="true"><div class="obj-move" data-obj="0"><div class="obj-float" style="animation-delay:-2s"><svg viewBox="0 0 400 170"><use href="#s-scissors"/></svg></div></div></div>
+      <div class="obj o-tape" aria-hidden="true"><div class="obj-move" data-obj="1"><div class="obj-float b"><svg viewBox="0 0 300 300"><use href="#s-tape"/></svg></div></div></div>
+      <div class="obj o-pins near" aria-hidden="true"><div class="obj-move" data-obj="2"><div class="obj-float flip"><svg viewBox="0 0 300 230"><use href="#s-pins"/></svg></div></div></div>
+      <div class="obj o-thimble" aria-hidden="true"><div class="obj-move" data-obj="3"><div class="obj-float b" style="animation-delay:-3s"><svg viewBox="0 0 160 190"><use href="#s-thimble"/></svg></div></div></div>
+      <div class="obj o-spool" aria-hidden="true"><div class="obj-move" data-obj="4"><div class="obj-float" style="animation-delay:-4s"><svg viewBox="0 0 220 270"><use href="#s-spool"/></svg></div></div></div>
+
+      <div class="title-wrap" id="heroTitle"><h1 class="title"><span>АНАСТАСИЯ</span><span class="sr-only"> — ателье ремонта и пошива одежды, Уфа</span></h1></div>
+
+      <div class="tagline" id="heroTag">
+        <h2>Подшить, ушить<br>и сшить <span class="stitch-u">по меркам</span></h2>
+        <div class="tag-row">
+          <p>Ателье в ТСК «Весна».<br>Маршала Жукова, 5/2, 3 этаж.</p>
+          <a class="round-btn" href="#services" aria-label="К услугам и ценам"><svg class="ic"><use href="#i-adr"/></svg></a>
+        </div>
+      </div>
+
+      <div class="scene-foot">
+        <a class="capsule" href="#services"><i><svg class="ic"><use href="#i-ad"/></svg></i><span id="capText">Листайте вниз</span></a>
+        <p class="scene-note">Ремонт и пошив —<br>в Сипайлово</p>
+      </div>
+      <div class="progress" id="heroProgress" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 02 УСЛУГИ -->
+  <section class="catalog" id="services" aria-labelledby="svc-title">
+    <div class="sec-top"><span class="lbl">Ремонт и пошив</span><span class="num">02 / Услуги</span></div>
+    <div class="cat-head">
+      <h2 class="cat-title" id="svc-title">Что сделать<br><span class="m">с вещью</span><span class="dot">.</span></h2>
+      <p class="cat-aside">Цены — из прайса ателье в 2ГИС<br>(обновлён 29 сентября 2026).<br><span class="m">Где цены нет — уточняйте по телефону.</span></p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Категории услуг" id="tabs"></div>
+    <div class="stage" id="stage" role="tabpanel" aria-labelledby="">
+      <div class="wheel" id="wheel" role="region" aria-label="Барабан услуг" tabindex="0">
+        <div class="dial" aria-hidden="true"><div class="dial-rot" id="dialRot"></div></div>
+        <span class="wheel-dot" aria-hidden="true"></span>
+        <ul class="opts" id="opts" role="listbox" aria-label="Услуги категории"></ul>
+        <div class="wheel-ctrl">
+          <p class="hint" id="wheelHint">Прокрутите, чтобы выбрать услугу</p>
+          <div class="ctrl-btns">
+            <button class="cbtn" id="wUp" type="button" aria-label="Предыдущая услуга"><svg class="ic"><use href="#i-cu"/></svg></button>
+            <span class="cnt" id="wCnt">01 <span class="m">/ 01</span></span>
+            <button class="cbtn" id="wDown" type="button" aria-label="Следующая услуга"><svg class="ic"><use href="#i-cd"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="card" id="card" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <div class="cat-foot">
+      <p>Прайс — не публичная оферта</p>
+      <p class="m">Цены — по карточке ателье в 2ГИС, обновлено 29 сентября 2026. Работы без цены взяты из отзывов клиентов и описания на Яндекс Картах: стоимость уточняйте по телефону +7 917 411-60-87.</p>
+    </div>
+  </section>
+
+  <!-- 03 О НАС -->
+  <section class="sec dark" id="about" aria-labelledby="about-title">
+    <div class="sec-top"><span class="lbl">О нас</span><span class="num">03 / Ателье</span></div>
+    <div class="about-grid">
+      <div class="about-l">
+        <h2 class="about-h" id="about-title">Ателье<br><span class="b">у дома.</span></h2>
+        <p class="about-sub">Третий этаж ТСК «Весна»,<br>Маршала Жукова, 5/2, Сипайлово.</p>
+        <a class="u-link" href="#services">Посмотреть услуги <svg class="ic"><use href="#i-adr"/></svg></a>
+      </div>
+      <div class="about-r">
+        <p class="about-lead">«Анастасия» — ателье ремонта и пошива одежды. В 2ГИС оно в рубриках «Ремонт одежды», «Швейные ателье» и «Ателье меха и кожи».</p>
+        <p class="about-p">Мастера клиенты в отзывах называют по имени — Анастасия. Сюда приносят джинсы и брюки подшить, куртки — зашить или поменять молнию, шубы — перешить, а платья и пальто заказывают по своим меркам.</p>
+        <div class="rows">
+          <div class="row"><span class="n">01</span><div><h3>5,0 в 2ГИС</h3><p>87 оценок и 58 отзывов в карточке ателье на 2ГИС (на 4 декабря 2026).</p></div></div>
+          <div class="row"><span class="n">02</span><div><h3>Открытый прайс</h3><p>17 позиций с ценами в 2ГИС: укорачивание низа и рукава, ушивание в поясе.</p></div></div>
+          <div class="row"><span class="n">03</span><div><h3>Не только одежда</h3><p>По отзывам — обивка и чехлы для дивана, подушки для детского сада, фурнитура на авто накидки из овчины.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 ОТЗЫВЫ -->
+  <section class="sec reviews" id="reviews" aria-labelledby="rev-title">
+    <div class="sec-top"><span class="lbl">Отзывы</span><span class="num">04 / Ателье</span></div>
+    <div class="rev-head">
+      <h2 class="h2" id="rev-title">Что пишут<br><span class="m">клиенты.</span></h2>
+      <p>Короткие цитаты из отзывов в 2ГИС и на Яндекс Картах. Полные тексты — по ссылкам.</p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev"><blockquote>«Я перфекционист в том, что касается швов и строчек, но работа Анастасии выше всяких похвал»</blockquote>
+        <footer><span class="who"><b>Людмила Ф.</b><span>апрель 2026</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
+      <article class="rev"><blockquote>«Ушивали свитеры… и очень трудоемкое восстановление… сноубордических перчаток (за которые отказались браться другие ателье)»</blockquote>
+        <footer><span class="who"><b>Альберт</b><span>февраль 2026</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
+      <article class="rev"><blockquote>«Меньше, чем за сутки, мою проблему решили очень аккуратным, ювелирным швом, который практически не заметен»</blockquote>
+        <footer><span class="who"><b>Регина С.</b><span>декабрь 2023</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
+      <article class="rev"><blockquote>«…перед началом согласовали крой, уточнили нюансы с декором и сделали первый макет… Далее были примерки, подгонка деталей»</blockquote>
+        <footer><span class="who"><b>Павел Х.</b><span>сентябрь 2025</span></span><a href="https://yandex.ru/maps/org/anastasiya/151792582037/reviews/" target="_blank" rel="noopener">Яндекс <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
+      <article class="rev"><blockquote>«Анастасия сшила подушки - солнышко для детского сада, качественно, быстро, по адекватной цене»</blockquote>
+        <footer><span class="who"><b>Марина Ш.</b><span>февраль 2025</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
+      <article class="rev"><blockquote>«…нужно было пришить подклад на атласное свадебное платье… Платье перестало просвечивать»</blockquote>
+        <footer><span class="who"><b>Natalia L.</b><span>июль 2026</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
+    </div>
+    <p class="rev-note">Рейтинг: 2ГИС — 5,0 (87 оценок), Яндекс Карты — 4,2 (7 оценок).</p>
+  </section>
+
+  <!-- 05 АДРЕС -->
+  <section class="sec loc" id="location" aria-labelledby="loc-title">
+    <div class="sec-top"><span class="lbl">Где нас найти</span><span class="num">05 / Ателье</span></div>
+    <div class="loc-grid">
+      <div>
+        <h2 class="h2" id="loc-title">Третий<br><span class="m">этаж.</span></h2>
+        <p class="addr">Уфа,<br>ул. Маршала Жукова, 5/2<small>ТСК «Весна», 3 этаж · Сипайлово, Октябрьский район</small></p>
+        <div class="hours">
+          <div><span>Понедельник — суббота</span><span class="v">часы уточняйте по телефону</span></div>
+          <div><span>Воскресенье</span><span class="v">выходной</span></div>
+        </div>
+        <div class="loc-btns">
+          <a class="btn fill" href="tel:+79174116087"><svg class="ic"><use href="#i-phone"/></svg>Позвонить</a>
+          <a class="btn" href="https://t.me/+79174116087" target="_blank" rel="noopener"><svg class="ic"><use href="#i-send"/></svg>Telegram</a>
+          <a class="btn" href="https://2gis.ru/ufa/firm/70000001048769215" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Маршрут в 2ГИС</a>
+        </div>
+        <p class="loc-note">Часы в источниках расходятся: в 2ГИС — 11:00–20:00 (сб до 18:00), на Яндекс Картах — 10:00–20:00 (сб до 18:00), на табличке у входа — пн–сб 10:00–20:00. Воскресенье — выходной везде. Парковка бесплатная (по данным 2ГИС). Схема справа — заглушка, не для навигации.</p>
+      </div>
+      <div class="map" aria-label="Схема-заглушка: ателье на улице Маршала Жукова, 5/2" role="img">
+        <svg viewBox="0 0 700 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="700" height="520" fill="#e7e1d7"/>
+          <g fill="#d9d1c4"><path d="M70 20 L250 20 L300 150 L110 170 Z"/><path d="M420 30 L640 10 L680 130 L470 160 Z"/><path d="M60 250 L230 230 L260 360 L90 390 Z"/><path d="M470 300 L660 280 L690 430 L500 450 Z"/><path d="M300 380 L430 370 L450 500 L320 510 Z"/></g>
+          <path d="M0 440 L250 400 L330 520 L0 520 Z" fill="#d5d8c6"/>
+          <g fill="none" stroke="#f6f2ec" stroke-linecap="round"><path d="M-20 210 C200 190 420 220 720 170" stroke-width="34"/><path d="M360 -20 C380 160 400 330 440 540" stroke-width="24"/><path d="M-20 400 C180 360 320 330 720 360" stroke-width="16"/></g>
+          <g fill="none" stroke="#cfc6b8" stroke-width="1"><path d="M-20 210 C200 190 420 220 720 170"/><path d="M360 -20 C380 160 400 330 440 540"/></g>
+          <path d="M150 300 C230 260 300 230 360 218 C380 214 386 218 385 218" fill="none" stroke="#c23a2e" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+          <circle cx="150" cy="300" r="5" fill="#141110"/>
+          <text x="470" y="178" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#6b635b" transform="rotate(-6 470 178)">ул. Маршала Жукова</text>
+        </svg>
+        <span class="m-tl">Уфа / схема-заглушка</span>
+        <span class="pin" aria-hidden="true">А</span>
+        <span class="pin-lbl">ТСК «Весна», 3 этаж</span>
+        <span class="m-br">Схема не для навигации</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 ЗАПИСЬ -->
+  <section class="appt" id="appointment" aria-labelledby="appt-title">
+    <div class="appt-l">
+      <div class="sec-top"><span class="lbl">Запись</span><span class="num">06 / Ателье</span></div>
+      <h2 class="appt-h" id="appt-title">Расскажите,<br><span class="m">что нужно.</span></h2>
+      <p class="appt-p">Форма соберёт сообщение для мастера: его можно отправить в Telegram или WhatsApp, скопировать или просто позвонить. На Яндекс Картах у ателье отмечена предварительная запись.</p>
+      <p class="appt-sign">Телефон: +7 917 411-60-87</p>
+      <p class="appt-note">Форма ничего никуда не отправляет: текст собирается в вашем браузере, и вы сами решаете, куда его переслать.</p>
+    </div>
+    <div class="appt-r">
+      <div class="form-wrap">
+        <h3>Сообщение мастеру</h3>
+        <p class="sub">Пара строк — и можно отправлять</p>
+        <form class="form" id="form" novalidate>
+          <div class="two">
+            <div class="field"><label for="f-name">Ваше имя</label><input id="f-name" name="name" autocomplete="given-name" placeholder="Как к вам обращаться" maxlength="80" required aria-describedby="e-name"><p class="err" id="e-name" role="alert"></p></div>
+            <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (999) 123-45-67" maxlength="25" required aria-describedby="e-phone"><p class="err" id="e-phone" role="alert"></p></div>
+          </div>
+          <div class="field"><label for="f-what">Что нужно сделать <span>Необязательно</span></label><select id="f-what" name="what"><option value="">Пока не знаю — нужна консультация</option></select></div>
+          <div class="field"><label for="f-comment">Комментарий <span>Необязательно</span></label><textarea id="f-comment" name="comment" maxlength="600" placeholder="Например: укоротить джинсы, сохранить низ"></textarea></div>
+          <div><p class="preview-lbl">Текст сообщения</p><div class="preview" id="preview" aria-live="polite"></div></div>
+          <div class="actions">
+            <button class="abtn" type="submit" data-act="tg">Скопировать и открыть Telegram <svg class="ic"><use href="#i-send"/></svg></button>
+            <button class="abtn" type="button" data-act="wa">Открыть WhatsApp <svg class="ic"><use href="#i-msg"/></svg></button>
+            <button class="abtn ghost" type="button" data-act="copy">Скопировать текст <svg class="ic"><use href="#i-copy"/></svg></button>
+            <a class="abtn ghost" href="tel:+79174116087">Позвонить <svg class="ic"><use href="#i-phone"/></svg></a>
+          </div>
+          <p class="status" id="status" role="status"></p>
+          <p class="privacy">Данные никуда не отправляются: сайт — демо без сервера. В Telegram нельзя передать готовый текст по ссылке, поэтому он копируется — вставьте его в чат.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 FAQ -->
+  <section class="sec" id="faq" aria-labelledby="faq-title">
+    <div class="sec-top"><span class="lbl">Частые вопросы</span><span class="num">07 / Ателье</span></div>
+    <div class="faq-grid">
+      <div class="faq-l">
+        <h2 class="h2" id="faq-title">Коротко<br><span class="m">о главном.</span></h2>
+        <p>Ответы — только по данным из 2ГИС,<br>Яндекс Карт и группы ВКонтакте.</p>
+        <a class="u-link" href="#appointment">Написать мастеру <svg class="ic"><use href="#i-adr"/></svg></a>
+      </div>
+      <div class="qs" id="faqList">
+        <div class="q"><button type="button" aria-expanded="true" aria-controls="a1" id="q1"><span class="n">01</span><span>Где находится ателье?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a1" role="region" aria-labelledby="q1">Уфа, улица Маршала Жукова, 5/2, ТСК «Весна», 3 этаж — Сипайлово, Октябрьский район. По данным 2ГИС рядом есть бесплатная парковка.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a2" id="q2"><span class="n">02</span><span>Какие часы работы?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a2" role="region" aria-labelledby="q2" hidden>Воскресенье — выходной. Остальные дни источники указывают по-разному: 2ГИС — 11:00–20:00 (суббота до 18:00), Яндекс Карты — 10:00–20:00 (суббота до 18:00), табличка у входа — пн–сб 10:00–20:00. Перед визитом уточните по телефону <a href="tel:+79174116087">+7 917 411-60-87</a>.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a3" id="q3"><span class="n">03</span><span>Как записаться?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a3" role="region" aria-labelledby="q3">Позвонить по номеру <a href="tel:+79174116087">+7 917 411-60-87</a> или написать в <a href="https://t.me/+79174116087" target="_blank" rel="noopener">Telegram</a> или WhatsApp — эти контакты указаны в 2ГИС. На Яндекс Картах у ателье отмечена предварительная запись.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a4" id="q4"><span class="n">04</span><span>Сколько стоит укоротить джинсы?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a4" role="region" aria-labelledby="q4">По прайсу в 2ГИС (обновлён 29 сентября 2026): джинсы — 400 ₽, с сохранением низа — 600 ₽. Остальные цены — в разделе «Услуги».</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a5" id="q5"><span class="n">05</span><span>Какие работы делают?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a5" role="region" aria-labelledby="q5">Ремонт и пошив одежды. В 2ГИС ателье в рубриках «Ремонт одежды», «Швейные ателье», «Ателье меха и кожи»; на Яндекс Картах указаны подгонка, ремонт трикотажа, пошив одежды из костюмных и пальтовых тканей, меха, трикотажа, кожи, а также пошив чехлов и домашнего текстиля.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a6" id="q6"><span class="n">06</span><span>Как можно оплатить?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a6" role="region" aria-labelledby="q6">В 2ГИС указан наличный расчёт, на Яндекс Картах — также QR-код, банковский перевод и предоплата. Удобный способ лучше уточнить при записи.</div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="f-top">
+    <a class="logo" href="#top" aria-label="Ателье «Анастасия» — наверх">анастасия<sup>+</sup></a>
+    <nav class="f-links" aria-label="Разделы в подвале">
+      <a href="#services">Услуги</a><a href="#about">О нас</a><a href="#reviews">Отзывы</a><a href="#location">Контакты</a><a href="#appointment">Запись</a><a href="#faq">Вопросы</a>
+      <a href="https://vk.ru/tvoyatelier" target="_blank" rel="noopener">ВКонтакте</a>
+    </nav>
+    <a class="f-up" href="#top">Наверх <svg class="ic"><use href="#i-au"/></svg></a>
+  </div>
+  <div class="f-bot">
+    <p>Анастасия / ремонт и пошив одежды, Уфа</p>
+    <p>Демо-концепт, не официальный сайт, удалим по первой просьбе. Данные — из карточек <a href="https://2gis.ru/ufa/firm/70000001048769215" target="_blank" rel="noopener">2ГИС</a>, <a href="https://yandex.ru/maps/org/anastasiya/151792582037/" target="_blank" rel="noopener">Яндекс Карт</a> и <a href="https://vk.ru/tvoyatelier" target="_blank" rel="noopener">группы ВК</a>. Фото работ — из карточки ателье в 2ГИС. Предметы на первом экране нарисованы для сайта. Шрифт Manrope (OFL).</p>
+  </div>
+</footer>
+
+<script type="application/json" id="catalog">
+{"categories":[
+ {"id":"hem","name":"Укорачивание","title":"Укорачивание низа изделия","services":[
+  {"name":"Джинсы","price":"400 ₽","desc":"Укорачивание низа джинсов.","img":"s-tape"},
+  {"name":"Джинсы с сохранением низа","short":"Джинсы, сохранить низ","price":"600 ₽","desc":"Укорачивание джинсов с сохранением низа.","img":"s-scissors"},
+  {"name":"Брюки классика","price":"500 ₽","desc":"Укорачивание низа классических брюк.","img":"s-tape"},
+  {"name":"Брюки трикотаж","price":"500 ₽","desc":"Укорачивание низа трикотажных брюк.","img":"s-spool"},
+  {"name":"Платье","price":"500–1 000 ₽","desc":"Укорачивание платья по низу.","img":"s-pins"},
+  {"name":"Юбка без подкладки","price":"500 ₽","desc":"Укорачивание юбки без подкладки.","img":"s-scissors"},
+  {"name":"Юбка на подкладке","price":"800 ₽","desc":"Укорачивание юбки на подкладке.","img":"s-thimble"},
+  {"name":"Жакет, плащ","price":"1 500–2 000 ₽","desc":"Укорачивание низа жакета или плаща.","img":"s-tape"},
+  {"name":"Пальто","price":"1 800–2 500 ₽","desc":"Укорачивание низа пальто.","img":"s-scissors"},
+  {"name":"Шуба","price":"2 500–4 000 ₽","desc":"Укорачивание низа шубы.","img":"s-pins"}]},
+ {"id":"sleeve","name":"Рукава","title":"Укорачивание рукава","services":[
+  {"name":"Рубашка, блуза с манжетой","short":"Рубашка, блуза","price":"600 ₽","desc":"Укорачивание рукава рубашки или блузы с манжетой.","img":"s-scissors"},
+  {"name":"Футболка","price":"500 ₽","desc":"Укорачивание рукава футболки.","img":"s-spool"},
+  {"name":"Жакет, плащ","price":"800–1 500 ₽","desc":"Укорачивание рукава жакета или плаща.","img":"s-tape"},
+  {"name":"Пальто","price":"1 500–2 500 ₽","desc":"Укорачивание рукава пальто.","img":"s-thimble"},
+  {"name":"Шуба","price":"1 800–2 500 ₽","desc":"Укорачивание рукава шубы.","img":"s-pins"}]},
+ {"id":"waist","name":"Ушивание в поясе","title":"Ушивание изделия в поясе","services":[
+  {"name":"Джинсы, брюки, трико","short":"Джинсы и брюки","price":"750–1 200 ₽","desc":"Ушивание джинсов, брюк или трико в поясе.","img":"s-pins"},
+  {"name":"Юбка","price":"600–1 200 ₽","desc":"Ушивание юбки в поясе.","img":"s-tape"}]},
+ {"id":"repair","name":"Ремонт","title":"Ремонт одежды","services":[
+  {"name":"Замена молнии","desc":"Замена молнии (замка). В отзывах 2ГИС: «поменяли замок на куртке», а с эко-шубой — «сделали замок».","img":"zipper.jpg"},
+  {"name":"Разрывы, прожоги, заплатки","short":"Разрывы и заплатки","desc":"Зашить разрыв или прожог, убрать дырку, поставить заплатку. Такие работы клиенты описывают в отзывах 2ГИС — чаще всего на куртках.","img":"s-spool"},
+  {"name":"Ремонт трикотажа","desc":"Ремонт трикотажных вещей — указан в особенностях ателье на Яндекс Картах.","img":"knit.jpg"},
+  {"name":"Отпаривание","desc":"Отпаривание куртки или плаща, в том числе из экокожи, — по отзывам в 2ГИС.","img":"s-thimble"},
+  {"name":"Подклад и фурнитура","desc":"Пришить подклад или фурнитуру. В отзывах 2ГИС — подклад к атласному свадебному платью и фурнитура на авто накидки из овчины.","img":"s-pins"}]},
+ {"id":"fit","name":"Подгонка","title":"Подгонка по фигуре","services":[
+  {"name":"Ушить по размеру","desc":"Ушить платье, свитер или джинсы, чтобы уменьшить размер, — такие работы описаны в отзывах 2ГИС.","img":"s-pins"},
+  {"name":"Пиджак и костюм","desc":"Подгонка пиджака и классического костюма по размеру — по отзывам в 2ГИС.","img":"s-tape"},
+  {"name":"Перешив шубы","desc":"Перешив меховых изделий. В 2ГИС ателье отнесено к рубрике «Ателье меха и кожи», в отзывах — перешив норковых шуб.","img":"s-scissors"}]},
+ {"id":"sew","name":"Пошив","title":"Пошив одежды и текстиля","services":[
+  {"name":"Платье по меркам","desc":"Пошив платья по вашим параметрам. В отзывах 2ГИС клиенты шили платья к юбилею.","img":"s-thimble"},
+  {"name":"Пальто","desc":"Пошив пальто. По отзыву клиента: согласование кроя, макет, примерки и подгонка деталей.","img":"s-scissors"},
+  {"name":"Костюм","desc":"Пошив костюма: на Яндекс Картах указан пошив из костюмных тканей, мужской и женской одежды.","img":"s-tape"},
+  {"name":"Чехлы и обивка","desc":"Пошив чехлов и ткани для обивки. В отзывах 2ГИС клиенты заказывали обивку дивана.","img":"sofa.jpg","wide":true},
+  {"name":"Подушки и текстиль","desc":"Домашний текстиль и подушки. В отзыве 2ГИС — подушки-«солнышко» для детского сада.","img":"pillows.jpg"}]}
+]}
+</script>
+<script src="js/main.js?v=2" defer></script>
+</body>
+</html>
