@@ -15,10 +15,10 @@
   var objs = Array.prototype.slice.call(document.querySelectorAll('.obj-move'));
   // порядок: ножницы, лента, игольница, напёрсток, катушка
   var OBJ = [
-    { x: -1, y: -.35, rot: -64, op: .85 },
-    { x: 1, y: -.25, rot: 20, op: .9 },
+    { x: -1, y: -.35, rot: -64, op: 1 },
+    { x: 1, y: -.25, rot: 20, op: 1 },
     { x: -.8, y: .9, rot: -10, op: 1 },
-    { x: -.6, y: -.8, rot: -16, op: .9 },
+    { x: -.6, y: -.8, rot: -16, op: 1 },
     { x: .9, y: .85, rot: 12, op: 1 }
   ];
   var ticking = false;

@@ -14,5 +14,9 @@ CC BY / CC BY-SA требуют подписи (автор, лицензия, с
 | spool-2.png | https://commons.wikimedia.org/wiki/File:Red_thread_(yarn).jpg | 多多123 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) | убран светлый фон, обрезано, добавлена тень |
 | pincushion.png | https://commons.wikimedia.org/wiki/File:Pincushion-Tomato.jpg | Evan-Amos | Public domain (Commons) | убран белый фон (булавки восстановлены по цвету, светлая кайма тени снизу убрана), обрезано, добавлена тень |
 
+## Версия 2 (WebP, sites/anastasia/img/hero/*.webp) — 2026-12-05
+scissors.webp, tape.webp, thimble.webp, spool-2.webp, pincushion.webp — те же исходники и вырезки, что у одноимённых PNG (см. таблицу выше).
+Дополнительно сделано: цветокоррекция (уровни чёрной и белой точки по гистограмме предмета, лёгкая S-кривая, насыщенность +15%, умеренная нерезкая маска; у spool-2 вместо неё лёгкое сглаживание шума), мягкая тень, полноцветный WebP с альфой (q90–91, без палитры).
+
 Подпись для подвала (пример):
 Фото предметов: Crisco 1492 (CC BY-SA 4.0), Simon A. Eugster (CC BY-SA 3.0), KoS/Sémhur (CC BY-SA 3.0), Clément Bucco-Lechat (CC BY-SA 3.0), W.carter (CC BY-SA 4.0), 多多123 (CC BY 4.0), Evan-Amos (PD) — Wikimedia Commons.
