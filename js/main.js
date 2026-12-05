@@ -249,6 +249,21 @@
     b.addEventListener('click', function () { act(b.getAttribute('data-act')); });
   });
 
+  /* ---------- Отзывы: счётчик ленты на телефоне ---------- */
+  var rvList = document.getElementById('rvList'), rvCnt = document.getElementById('rvCnt');
+  if (rvList && rvCnt) {
+    var rvItems = rvList.children, rvTick = false;
+    rvList.addEventListener('scroll', function () {
+      if (rvTick) return; rvTick = true;
+      requestAnimationFrame(function () {
+        rvTick = false;
+        var w = rvItems[0].getBoundingClientRect().width + 16;
+        var i = Math.min(rvItems.length - 1, Math.round(rvList.scrollLeft / w));
+        rvCnt.textContent = pad2(i + 1) + ' / ' + pad2(rvItems.length);
+      });
+    }, { passive: true });
+  }
+
   /* ---------- FAQ: открыт один, первый по умолчанию ---------- */
   var qs = Array.prototype.slice.call(document.querySelectorAll('#faqList .q button'));
   qs.forEach(function (b) {

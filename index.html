@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#141110">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/manrope-800.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/style.css?v=9">
 </head>
 <body>
 
-<!-- Спрайт: иконки в стиле Lucide и предметы ателье (нарисованы вручную) -->
+<!-- Спрайт: иконки в стиле Lucide и предметы ателье для карточек услуг (нарисованы вручную) -->
 <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
   <defs>
     <!-- общие градиенты -->
@@ -47,7 +47,7 @@
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
   <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
   <symbol id="i-msg" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
-  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path class="v" d="M12 5v14"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path class="v" style="opacity:var(--pm-v,1);transition:opacity .2s" d="M12 5v14"/></symbol>
 
   <!-- Предметы ателье -->
   <symbol id="s-scissors" viewBox="0 0 400 170">
@@ -160,11 +160,11 @@
         </g>
       </svg>
 
-      <div class="obj o-scissors" aria-hidden="true"><div class="obj-move" data-obj="0"><div class="obj-float" style="animation-delay:-2s"><svg viewBox="0 0 400 170"><use href="#s-scissors"/></svg></div></div></div>
-      <div class="obj o-tape" aria-hidden="true"><div class="obj-move" data-obj="1"><div class="obj-float b"><svg viewBox="0 0 300 300"><use href="#s-tape"/></svg></div></div></div>
-      <div class="obj o-pins near" aria-hidden="true"><div class="obj-move" data-obj="2"><div class="obj-float flip"><svg viewBox="0 0 300 230"><use href="#s-pins"/></svg></div></div></div>
-      <div class="obj o-thimble" aria-hidden="true"><div class="obj-move" data-obj="3"><div class="obj-float b" style="animation-delay:-3s"><svg viewBox="0 0 160 190"><use href="#s-thimble"/></svg></div></div></div>
-      <div class="obj o-spool" aria-hidden="true"><div class="obj-move" data-obj="4"><div class="obj-float" style="animation-delay:-4s"><svg viewBox="0 0 220 270"><use href="#s-spool"/></svg></div></div></div>
+      <div class="obj o-scissors" aria-hidden="true"><div class="obj-move" data-obj="0"><div class="obj-float" style="animation-delay:-2s"><img src="img/hero/scissors.png" width="1030" height="812" alt="" decoding="async" fetchpriority="high"></div></div></div>
+      <div class="obj o-tape" aria-hidden="true"><div class="obj-move" data-obj="1"><div class="obj-float b"><img src="img/hero/tape.png" width="1000" height="676" alt="" decoding="async"></div></div></div>
+      <div class="obj o-pins near" aria-hidden="true"><div class="obj-move" data-obj="2"><div class="obj-float flip"><img src="img/hero/pincushion.png" width="1011" height="704" alt="" decoding="async"></div></div></div>
+      <div class="obj o-thimble" aria-hidden="true"><div class="obj-move" data-obj="3"><div class="obj-float b" style="animation-delay:-3s"><img src="img/hero/thimble.png" width="696" height="849" alt="" decoding="async"></div></div></div>
+      <div class="obj o-spool" aria-hidden="true"><div class="obj-move" data-obj="4"><div class="obj-float" style="animation-delay:-4s"><img src="img/hero/spool-2.png" width="812" height="599" alt="" decoding="async"></div></div></div>
 
       <div class="title-wrap" id="heroTitle"><h1 class="title"><span>АНАСТАСИЯ</span><span class="sr-only"> — ателье ремонта и пошива одежды, Уфа</span></h1></div>
 
@@ -238,50 +238,90 @@
   <!-- 04 ОТЗЫВЫ -->
   <section class="sec reviews" id="reviews" aria-labelledby="rev-title">
     <div class="sec-top"><span class="lbl">Отзывы</span><span class="num">04 / Ателье</span></div>
-    <div class="rev-head">
+    <div class="sec-head">
       <h2 class="h2" id="rev-title">Что пишут<br><span class="m">клиенты.</span></h2>
-      <p>Короткие цитаты из отзывов в 2ГИС и на Яндекс Картах. Полные тексты — по ссылкам.</p>
+      <p class="sec-aside">Короткие цитаты из отзывов в 2ГИС<br>и на Яндекс Картах. Полные тексты — по ссылкам.</p>
     </div>
-    <div class="rev-grid">
-      <article class="rev"><blockquote>«Я перфекционист в том, что касается швов и строчек, но работа Анастасии выше всяких похвал»</blockquote>
-        <footer><span class="who"><b>Людмила Ф.</b><span>апрель 2026</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
-      <article class="rev"><blockquote>«Ушивали свитеры… и очень трудоемкое восстановление… сноубордических перчаток (за которые отказались браться другие ателье)»</blockquote>
-        <footer><span class="who"><b>Альберт</b><span>февраль 2026</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
-      <article class="rev"><blockquote>«Меньше, чем за сутки, мою проблему решили очень аккуратным, ювелирным швом, который практически не заметен»</blockquote>
-        <footer><span class="who"><b>Регина С.</b><span>декабрь 2023</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
-      <article class="rev"><blockquote>«…перед началом согласовали крой, уточнили нюансы с декором и сделали первый макет… Далее были примерки, подгонка деталей»</blockquote>
-        <footer><span class="who"><b>Павел Х.</b><span>сентябрь 2025</span></span><a href="https://yandex.ru/maps/org/anastasiya/151792582037/reviews/" target="_blank" rel="noopener">Яндекс <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
-      <article class="rev"><blockquote>«Анастасия сшила подушки - солнышко для детского сада, качественно, быстро, по адекватной цене»</blockquote>
-        <footer><span class="who"><b>Марина Ш.</b><span>февраль 2025</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
-      <article class="rev"><blockquote>«…нужно было пришить подклад на атласное свадебное платье… Платье перестало просвечивать»</blockquote>
-        <footer><span class="who"><b>Natalia L.</b><span>июль 2026</span></span><a href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ic"><use href="#i-aur"/></svg></a></footer></article>
+    <div class="rv-list" id="rvList">
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Анастасия / 01</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Я перфекционист в том, что касается швов и строчек, но работа Анастасии выше всяких похвал»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>2ГИС</span><span>апрель 2026</span></div>
+        <h3 class="rv-name">Людмила Ф.</h3>
+        <a class="rv-link" href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">Отзыв на 2ГИС <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Анастасия / 02</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Ушивали свитеры… и очень трудоемкое восстановление… сноубордических перчаток (за которые отказались браться другие ателье)»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>2ГИС</span><span>февраль 2026</span></div>
+        <h3 class="rv-name">Альберт</h3>
+        <a class="rv-link" href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">Отзыв на 2ГИС <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Анастасия / 03</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Меньше, чем за сутки, мою проблему решили очень аккуратным, ювелирным швом, который практически не заметен»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>2ГИС</span><span>декабрь 2023</span></div>
+        <h3 class="rv-name">Регина С.</h3>
+        <a class="rv-link" href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">Отзыв на 2ГИС <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Анастасия / 04</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«…перед началом согласовали крой, уточнили нюансы с декором и сделали первый макет… Далее были примерки, подгонка деталей»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>Яндекс Карты</span><span>сентябрь 2025</span></div>
+        <h3 class="rv-name">Павел Х.</h3>
+        <a class="rv-link" href="https://yandex.ru/maps/org/anastasiya/151792582037/reviews/" target="_blank" rel="noopener">Отзыв на Яндекс Картах <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Анастасия / 05</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«Анастасия сшила подушки - солнышко для детского сада, качественно, быстро, по адекватной цене»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>2ГИС</span><span>февраль 2025</span></div>
+        <h3 class="rv-name">Марина Ш.</h3>
+        <a class="rv-link" href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">Отзыв на 2ГИС <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
+      <article class="rv">
+        <div class="rv-sheet"><div class="rv-top"><span>Анастасия / 06</span><span aria-hidden="true">«»</span></div>
+          <blockquote>«…нужно было пришить подклад на атласное свадебное платье… Платье перестало просвечивать»</blockquote>
+          <span class="rv-seam" aria-hidden="true"></span></div>
+        <div class="rv-meta"><span>2ГИС</span><span>июль 2026</span></div>
+        <h3 class="rv-name">Natalia L.</h3>
+        <a class="rv-link" href="https://2gis.ru/ufa/firm/70000001048769215/tab/reviews" target="_blank" rel="noopener">Отзыв на 2ГИС <svg class="ic"><use href="#i-aur"/></svg></a>
+      </article>
     </div>
-    <p class="rev-note">Рейтинг: 2ГИС — 5,0 (87 оценок), Яндекс Карты — 4,2 (7 оценок).</p>
+    <div class="rv-foot">
+      <p class="sec-note">Рейтинг: 2ГИС — 5,0 (87 оценок), Яндекс Карты — 4,2 (7 оценок).</p>
+      <div class="rv-nav" aria-hidden="true"><span id="rvCnt">01 / 06</span></div>
+    </div>
   </section>
 
   <!-- 05 АДРЕС -->
   <section class="sec loc" id="location" aria-labelledby="loc-title">
     <div class="sec-top"><span class="lbl">Где нас найти</span><span class="num">05 / Ателье</span></div>
     <div class="loc-grid">
-      <div>
+      <div class="loc-l">
         <h2 class="h2" id="loc-title">Третий<br><span class="m">этаж.</span></h2>
-        <p class="addr">Уфа,<br>ул. Маршала Жукова, 5/2<small>ТСК «Весна», 3 этаж · Сипайлово, Октябрьский район</small></p>
-        <div class="hours">
-          <div><span>Понедельник — суббота</span><span class="v">часы уточняйте по телефону</span></div>
-          <div><span>Воскресенье</span><span class="v">выходной</span></div>
-        </div>
-        <div class="loc-btns">
-          <a class="btn fill" href="tel:+79174116087"><svg class="ic"><use href="#i-phone"/></svg>Позвонить</a>
-          <a class="btn" href="https://t.me/+79174116087" target="_blank" rel="noopener"><svg class="ic"><use href="#i-send"/></svg>Telegram</a>
-          <a class="btn" href="https://2gis.ru/ufa/firm/70000001048769215" target="_blank" rel="noopener"><svg class="ic"><use href="#i-pin"/></svg>Маршрут в 2ГИС</a>
-        </div>
-        <p class="loc-note">Часы в источниках расходятся: в 2ГИС — 11:00–20:00 (сб до 18:00), на Яндекс Картах — 10:00–20:00 (сб до 18:00), на табличке у входа — пн–сб 10:00–20:00. Воскресенье — выходной везде. Парковка бесплатная (по данным 2ГИС). Схема справа — заглушка, не для навигации.</p>
+        <p class="addr">Уфа,<br>ул. Маршала Жукова, 5/2</p>
+        <p class="addr-sub">ТСК «Весна», 3 этаж · Сипайлово, Октябрьский район</p>
+        <dl class="hours">
+          <div><dt>Понедельник — суббота</dt><dd>часы уточняйте по телефону</dd></div>
+          <div><dt>Воскресенье</dt><dd>выходной</dd></div>
+        </dl>
+        <ul class="links">
+          <li><a href="tel:+79174116087"><span>Позвонить</span><span class="v">+7 917 411-60-87</span><svg class="ic"><use href="#i-aur"/></svg></a></li>
+          <li><a href="https://t.me/+79174116087" target="_blank" rel="noopener"><span>Telegram</span><span class="v">t.me/+79174116087</span><svg class="ic"><use href="#i-aur"/></svg></a></li>
+          <li><a href="https://2gis.ru/ufa/firm/70000001048769215" target="_blank" rel="noopener"><span>Маршрут в 2ГИС</span><span class="v">Маршала Жукова, 5/2</span><svg class="ic"><use href="#i-aur"/></svg></a></li>
+        </ul>
+        <p class="sec-note">Часы в источниках расходятся: в 2ГИС — 11:00–20:00 (сб до 18:00), на Яндекс Картах — 10:00–20:00 (сб до 18:00), на табличке у входа — пн–сб 10:00–20:00. Воскресенье — выходной везде. Парковка бесплатная (по данным 2ГИС). Схема района — заглушка, не для навигации.</p>
       </div>
       <div class="map" aria-label="Схема-заглушка: ателье на улице Маршала Жукова, 5/2" role="img">
         <svg viewBox="0 0 700 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <rect width="700" height="520" fill="#e7e1d7"/>
-          <g fill="#d9d1c4"><path d="M70 20 L250 20 L300 150 L110 170 Z"/><path d="M420 30 L640 10 L680 130 L470 160 Z"/><path d="M60 250 L230 230 L260 360 L90 390 Z"/><path d="M470 300 L660 280 L690 430 L500 450 Z"/><path d="M300 380 L430 370 L450 500 L320 510 Z"/></g>
-          <path d="M0 440 L250 400 L330 520 L0 520 Z" fill="#d5d8c6"/>
+          <g fill="#dbd3c6"><path d="M70 20 L250 20 L300 150 L110 170 Z"/><path d="M420 30 L640 10 L680 130 L470 160 Z"/><path d="M60 250 L230 230 L260 360 L90 390 Z"/><path d="M470 300 L660 280 L690 430 L500 450 Z"/><path d="M300 380 L430 370 L450 500 L320 510 Z"/></g>
+          <path d="M0 440 L250 400 L330 520 L0 520 Z" fill="#d6d8c8"/>
           <g fill="none" stroke="#f6f2ec" stroke-linecap="round"><path d="M-20 210 C200 190 420 220 720 170" stroke-width="34"/><path d="M360 -20 C380 160 400 330 440 540" stroke-width="24"/><path d="M-20 400 C180 360 320 330 720 360" stroke-width="16"/></g>
           <g fill="none" stroke="#cfc6b8" stroke-width="1"><path d="M-20 210 C200 190 420 220 720 170"/><path d="M360 -20 C380 160 400 330 440 540"/></g>
           <path d="M150 300 C230 260 300 230 360 218 C380 214 386 218 385 218" fill="none" stroke="#c23a2e" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
@@ -289,9 +329,9 @@
           <text x="470" y="178" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#6b635b" transform="rotate(-6 470 178)">ул. Маршала Жукова</text>
         </svg>
         <span class="m-tl">Уфа / схема-заглушка</span>
-        <span class="pin" aria-hidden="true">А</span>
+        <span class="pin" aria-hidden="true">а</span>
         <span class="pin-lbl">ТСК «Весна», 3 этаж</span>
-        <span class="m-br">Схема не для навигации</span>
+        <span class="m-br">Схема не для навигации <svg class="ic"><use href="#i-aur"/></svg></span>
       </div>
     </div>
   </section>
@@ -316,12 +356,12 @@
           </div>
           <div class="field"><label for="f-what">Что нужно сделать <span>Необязательно</span></label><select id="f-what" name="what"><option value="">Пока не знаю — нужна консультация</option></select></div>
           <div class="field"><label for="f-comment">Комментарий <span>Необязательно</span></label><textarea id="f-comment" name="comment" maxlength="600" placeholder="Например: укоротить джинсы, сохранить низ"></textarea></div>
-          <div><p class="preview-lbl">Текст сообщения</p><div class="preview" id="preview" aria-live="polite"></div></div>
-          <div class="actions">
-            <button class="abtn" type="submit" data-act="tg">Скопировать и открыть Telegram <svg class="ic"><use href="#i-send"/></svg></button>
-            <button class="abtn" type="button" data-act="wa">Открыть WhatsApp <svg class="ic"><use href="#i-msg"/></svg></button>
-            <button class="abtn ghost" type="button" data-act="copy">Скопировать текст <svg class="ic"><use href="#i-copy"/></svg></button>
-            <a class="abtn ghost" href="tel:+79174116087">Позвонить <svg class="ic"><use href="#i-phone"/></svg></a>
+          <div class="field"><p class="preview-lbl">Текст сообщения</p><div class="preview" id="preview" aria-live="polite"></div></div>
+          <button class="abtn" type="submit" data-act="tg">Скопировать и открыть Telegram <svg class="ic"><use href="#i-aur"/></svg></button>
+          <div class="alt-acts">
+            <button type="button" data-act="wa">WhatsApp <svg class="ic"><use href="#i-aur"/></svg></button>
+            <button type="button" data-act="copy">Скопировать текст <svg class="ic"><use href="#i-copy"/></svg></button>
+            <a href="tel:+79174116087">Позвонить <svg class="ic"><use href="#i-aur"/></svg></a>
           </div>
           <p class="status" id="status" role="status"></p>
           <p class="privacy">Данные никуда не отправляются: сайт — демо без сервера. В Telegram нельзя передать готовый текст по ссылке, поэтому он копируется — вставьте его в чат.</p>
@@ -331,7 +371,7 @@
   </section>
 
   <!-- 07 FAQ -->
-  <section class="sec" id="faq" aria-labelledby="faq-title">
+  <section class="sec faq" id="faq" aria-labelledby="faq-title">
     <div class="sec-top"><span class="lbl">Частые вопросы</span><span class="num">07 / Ателье</span></div>
     <div class="faq-grid">
       <div class="faq-l">
@@ -340,18 +380,18 @@
         <a class="u-link" href="#appointment">Написать мастеру <svg class="ic"><use href="#i-adr"/></svg></a>
       </div>
       <div class="qs" id="faqList">
-        <div class="q"><button type="button" aria-expanded="true" aria-controls="a1" id="q1"><span class="n">01</span><span>Где находится ателье?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+        <div class="q"><button type="button" aria-expanded="true" aria-controls="a1" id="q1"><span class="n">01</span><span class="qt">Где находится ателье?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
           <div class="a" id="a1" role="region" aria-labelledby="q1">Уфа, улица Маршала Жукова, 5/2, ТСК «Весна», 3 этаж — Сипайлово, Октябрьский район. По данным 2ГИС рядом есть бесплатная парковка.</div></div>
-        <div class="q"><button type="button" aria-expanded="false" aria-controls="a2" id="q2"><span class="n">02</span><span>Какие часы работы?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a2" id="q2"><span class="n">02</span><span class="qt">Какие часы работы?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
           <div class="a" id="a2" role="region" aria-labelledby="q2" hidden>Воскресенье — выходной. Остальные дни источники указывают по-разному: 2ГИС — 11:00–20:00 (суббота до 18:00), Яндекс Карты — 10:00–20:00 (суббота до 18:00), табличка у входа — пн–сб 10:00–20:00. Перед визитом уточните по телефону <a href="tel:+79174116087">+7 917 411-60-87</a>.</div></div>
-        <div class="q"><button type="button" aria-expanded="false" aria-controls="a3" id="q3"><span class="n">03</span><span>Как записаться?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
-          <div class="a" id="a3" role="region" aria-labelledby="q3">Позвонить по номеру <a href="tel:+79174116087">+7 917 411-60-87</a> или написать в <a href="https://t.me/+79174116087" target="_blank" rel="noopener">Telegram</a> или WhatsApp — эти контакты указаны в 2ГИС. На Яндекс Картах у ателье отмечена предварительная запись.</div></div>
-        <div class="q"><button type="button" aria-expanded="false" aria-controls="a4" id="q4"><span class="n">04</span><span>Сколько стоит укоротить джинсы?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
-          <div class="a" id="a4" role="region" aria-labelledby="q4">По прайсу в 2ГИС (обновлён 29 сентября 2026): джинсы — 400 ₽, с сохранением низа — 600 ₽. Остальные цены — в разделе «Услуги».</div></div>
-        <div class="q"><button type="button" aria-expanded="false" aria-controls="a5" id="q5"><span class="n">05</span><span>Какие работы делают?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
-          <div class="a" id="a5" role="region" aria-labelledby="q5">Ремонт и пошив одежды. В 2ГИС ателье в рубриках «Ремонт одежды», «Швейные ателье», «Ателье меха и кожи»; на Яндекс Картах указаны подгонка, ремонт трикотажа, пошив одежды из костюмных и пальтовых тканей, меха, трикотажа, кожи, а также пошив чехлов и домашнего текстиля.</div></div>
-        <div class="q"><button type="button" aria-expanded="false" aria-controls="a6" id="q6"><span class="n">06</span><span>Как можно оплатить?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
-          <div class="a" id="a6" role="region" aria-labelledby="q6">В 2ГИС указан наличный расчёт, на Яндекс Картах — также QR-код, банковский перевод и предоплата. Удобный способ лучше уточнить при записи.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a3" id="q3"><span class="n">03</span><span class="qt">Как записаться?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a3" role="region" aria-labelledby="q3" hidden>Позвонить по номеру <a href="tel:+79174116087">+7 917 411-60-87</a> или написать в <a href="https://t.me/+79174116087" target="_blank" rel="noopener">Telegram</a> или WhatsApp — эти контакты указаны в 2ГИС. На Яндекс Картах у ателье отмечена предварительная запись.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a4" id="q4"><span class="n">04</span><span class="qt">Сколько стоит укоротить джинсы?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a4" role="region" aria-labelledby="q4" hidden>По прайсу в 2ГИС (обновлён 29 сентября 2026): джинсы — 400 ₽, с сохранением низа — 600 ₽. Остальные цены — в разделе «Услуги».</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a5" id="q5"><span class="n">05</span><span class="qt">Какие работы делают?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a5" role="region" aria-labelledby="q5" hidden>Ремонт и пошив одежды. В 2ГИС ателье в рубриках «Ремонт одежды», «Швейные ателье», «Ателье меха и кожи»; на Яндекс Картах указаны подгонка, ремонт трикотажа, пошив одежды из костюмных и пальтовых тканей, меха, трикотажа, кожи, а также пошив чехлов и домашнего текстиля.</div></div>
+        <div class="q"><button type="button" aria-expanded="false" aria-controls="a6" id="q6"><span class="n">06</span><span class="qt">Как можно оплатить?</span><svg class="ic pm"><use href="#i-plus"/></svg></button>
+          <div class="a" id="a6" role="region" aria-labelledby="q6" hidden>В 2ГИС указан наличный расчёт, на Яндекс Картах — также QR-код, банковский перевод и предоплата. Удобный способ лучше уточнить при записи.</div></div>
       </div>
     </div>
   </section>
@@ -361,14 +401,14 @@
   <div class="f-top">
     <a class="logo" href="#top" aria-label="Ателье «Анастасия» — наверх">анастасия<sup>+</sup></a>
     <nav class="f-links" aria-label="Разделы в подвале">
-      <a href="#services">Услуги</a><a href="#about">О нас</a><a href="#reviews">Отзывы</a><a href="#location">Контакты</a><a href="#appointment">Запись</a><a href="#faq">Вопросы</a>
-      <a href="https://vk.ru/tvoyatelier" target="_blank" rel="noopener">ВКонтакте</a>
+      <a href="#services">Услуги</a><a href="#about">О нас</a><a href="#reviews">Отзывы</a><a href="#location">Контакты</a><a href="#appointment">Запись</a><a href="#faq">Вопросы</a><a href="https://vk.ru/tvoyatelier" target="_blank" rel="noopener">ВКонтакте</a>
     </nav>
     <a class="f-up" href="#top">Наверх <svg class="ic"><use href="#i-au"/></svg></a>
   </div>
   <div class="f-bot">
     <p>Анастасия / ремонт и пошив одежды, Уфа</p>
-    <p>Демо-концепт, не официальный сайт, удалим по первой просьбе. Данные — из карточек <a href="https://2gis.ru/ufa/firm/70000001048769215" target="_blank" rel="noopener">2ГИС</a>, <a href="https://yandex.ru/maps/org/anastasiya/151792582037/" target="_blank" rel="noopener">Яндекс Карт</a> и <a href="https://vk.ru/tvoyatelier" target="_blank" rel="noopener">группы ВК</a>. Фото работ — из карточки ателье в 2ГИС. Предметы на первом экране нарисованы для сайта. Шрифт Manrope (OFL).</p>
+    <p>Демо-концепт, не официальный сайт, удалим по первой просьбе. Данные — из карточек <a href="https://2gis.ru/ufa/firm/70000001048769215" target="_blank" rel="noopener">2ГИС</a>, <a href="https://yandex.ru/maps/org/anastasiya/151792582037/" target="_blank" rel="noopener">Яндекс Карт</a> и <a href="https://vk.ru/tvoyatelier" target="_blank" rel="noopener">группы ВК</a>. Фото работ — из карточки ателье в 2ГИС. Шрифт Manrope (OFL).</p>
+    <p class="f-credits">Предметы на первом экране — фото Wikimedia Commons (фон убран, добавлена тень): ножницы — <a href="https://commons.wikimedia.org/wiki/File:Pair_of_scissors_with_black_handle,_2015-06-07.jpg" target="_blank" rel="noopener">Crisco 1492</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>; сантиметр — <a href="https://commons.wikimedia.org/wiki/File:Tape_measure_colored.jpeg" target="_blank" rel="noopener">Simon A. Eugster</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>; напёрсток — <a href="https://commons.wikimedia.org/wiki/File:Thimble.jpg" target="_blank" rel="noopener">Clément Bucco-Lechat</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>; нитки — <a href="https://commons.wikimedia.org/wiki/File:Red_thread_(yarn).jpg" target="_blank" rel="noopener">多多123</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a>; игольница — <a href="https://commons.wikimedia.org/wiki/File:Pincushion-Tomato.jpg" target="_blank" rel="noopener">Evan-Amos</a>, public domain. Обработанные PNG распространяются на тех же условиях (<a href="img/hero/LICENSES.md">LICENSES.md</a>).</p>
   </div>
 </footer>
 
@@ -412,6 +452,6 @@
   {"name":"Подушки и текстиль","desc":"Домашний текстиль и подушки. В отзыве 2ГИС — подушки-«солнышко» для детского сада.","img":"pillows.jpg"}]}
 ]}
 </script>
-<script src="js/main.js?v=2" defer></script>
+<script src="js/main.js?v=9" defer></script>
 </body>
 </html>
